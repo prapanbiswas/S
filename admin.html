@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0805">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin — ShokherSrity</title>
+
+  <!-- Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src  'self' https://www.gstatic.com https://www.googleapis.com https://unpkg.com https://*.firebaseio.com https://*.firebasedatabase.app;
+    style-src   'self' https://fonts.googleapis.com https://unpkg.com 'unsafe-inline';
+    font-src    'self' https://fonts.gstatic.com;
+    connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com;
+    img-src     'self' data: https: blob:;
+    frame-src   'none';
+    object-src  'none';
+  ">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="attached_assets/logo.webp" type="image/webp">
+
+  <style>
+    /* =====================================================
+       ADMIN PANEL — DESIGN TOKEN EXTENSIONS
+       Uses existing Golden Liquid Glass design system
+    ===================================================== */
+    :root {
+      --admin-sidebar-w: 260px;
+      --admin-topbar-h: 64px;
+    }
+
+    body { background: var(--color-off-white, #f8f5f0); }
+
+    /* ---- Auth Screen ---- */
+    #auth-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0a0805 0%, #1a1209 60%, #2a1c0f 100%);
+    }
+    .auth-card {
+      width: 100%;
+      max-width: 420px;
+      padding: 3rem 2.5rem;
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(212,175,55,0.25);
+      border-radius: 20px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.5);
+    }
+    .auth-logo {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .auth-logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      color: #D4AF37;
+      letter-spacing: 0.05em;
+    }
+    .auth-subtitle {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.45);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-top: 0.25rem;
+    }
+    .auth-form-group { margin-bottom: 1.25rem; }
+    .auth-label {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+    .auth-input {
+      width: 100%;
+      padding: 0.875rem 1rem;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(212,175,55,0.2);
+      border-radius: 10px;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+      box-sizing: border-box;
+    }
+    .auth-input:focus { border-color: rgba(212,175,55,0.6); }
+    .auth-btn {
+      width: 100%;
+      padding: 1rem;
+      background: linear-gradient(135deg, #D4AF37, #B8960C);
+      border: none;
+      border-radius: 10px;
+      color: #0a0805;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      transition: opacity 0.2s, transform 0.15s;
+    }
+    .auth-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .auth-error {
+      background: rgba(220,50,50,0.15);
+      border: 1px solid rgba(220,50,50,0.3);
+      border-radius: 8px;
+      color: #ff7878;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      padding: 0.75rem 1rem;
+      margin-top: 1rem;
+      display: none;
+    }
+    .auth-error.visible { display: block; }
+
+    /* ---- Admin App Shell (hidden until authed) ---- */
+    #admin-app { display: none; min-height: 100vh; }
+
+    /* Topbar */
+    .admin-topbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--admin-topbar-h);
+      background: rgba(10,8,5,0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(212,175,55,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 1.5rem 0 calc(var(--admin-sidebar-w) + 1.5rem);
+      z-index: 1000;
+    }
+    .admin-topbar-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.85);
+    }
+    .admin-topbar-right { display: flex; align-items: center; gap: 1rem; }
+    .admin-user-info {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.4);
+    }
+    .admin-logout-btn {
+      padding: 0.4rem 1rem;
+      background: rgba(212,175,55,0.1);
+      border: 1px solid rgba(212,175,55,0.3);
+      border-radius: 6px;
+      color: #D4AF37;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .admin-logout-btn:hover { background: rgba(212,175,55,0.2); }
+
+    /* Sidebar */
+    .admin-sidebar {
+      position: fixed;
+      top: 0; left: 0;
+      width: var(--admin-sidebar-w);
+      height: 100vh;
+      background: rgba(10,8,5,0.98);
+      border-right: 1px solid rgba(212,175,55,0.12);
+      padding-top: calc(var(--admin-topbar-h) + 1rem);
+      overflow-y: auto;
+      z-index: 999;
+    }
+    .admin-sidebar-section {
+      padding: 0.5rem 1rem 0.5rem;
+    }
+    .admin-sidebar-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 0.75rem 0.5rem 0.25rem;
+    }
+    .admin-nav-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.7rem 0.75rem;
+      border-radius: 8px;
+      color: rgba(255,255,255,0.55);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+      border: none;
+      background: none;
+      width: 100%;
+      text-align: left;
+    }
+    .admin-nav-item:hover { background: rgba(255,255,255,0.05); color: rgba(255,255,255,0.85); }
+    .admin-nav-item.active { background: rgba(212,175,55,0.12); color: #D4AF37; }
+    .admin-nav-item svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* Main content */
+    .admin-main {
+      margin-left: var(--admin-sidebar-w);
+      padding-top: var(--admin-topbar-h);
+      min-height: 100vh;
+      background: #f5f2ed;
+    }
+    .admin-content { padding: 2rem; }
+    .admin-panel { display: none; }
+    .admin-panel.active { display: block; }
+
+    /* Cards */
+    .admin-section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #1a1209;
+      margin-bottom: 0.25rem;
+    }
+    .admin-section-subtitle {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 1.5rem;
+    }
+    .admin-card {
+      background: #fff;
+      border: 1px solid rgba(212,175,55,0.15);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    }
+    .admin-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+    .admin-card-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #1a1209;
+    }
+    .admin-card-meta {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      color: #aaa;
+    }
+
+    /* Toggle Switch */
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 44px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+    .toggle-switch input { opacity: 0; width: 0; height: 0; }
+    .toggle-slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background: #e0d8cc;
+      border-radius: 24px;
+      transition: background 0.2s;
+    }
+    .toggle-slider::before {
+      content: "";
+      position: absolute;
+      width: 18px; height: 18px;
+      left: 3px; top: 3px;
+      background: #fff;
+      border-radius: 50%;
+      transition: transform 0.2s;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    }
+    .toggle-switch input:checked + .toggle-slider { background: #D4AF37; }
+    .toggle-switch input:checked + .toggle-slider::before { transform: translateX(20px); }
+
+    /* Item row */
+    .admin-item-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    .admin-item-row:last-child { border-bottom: none; }
+    .admin-item-thumb {
+      width: 56px; height: 56px;
+      object-fit: cover;
+      border-radius: 8px;
+      flex-shrink: 0;
+      background: #f0ebe3;
+    }
+    .admin-item-info { flex: 1; min-width: 0; }
+    .admin-item-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #1a1209;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .admin-item-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      color: #aaa;
+      margin-top: 0.1rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .admin-item-actions { display: flex; align-items: center; gap: 0.5rem; }
+
+    /* Form */
+    .admin-form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .admin-form-group { display: flex; flex-direction: column; gap: 0.35rem; }
+    .admin-form-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+    .admin-form-input, .admin-form-select, .admin-form-textarea {
+      padding: 0.65rem 0.9rem;
+      border: 1px solid rgba(0,0,0,0.12);
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      color: #1a1209;
+      background: #fafaf8;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .admin-form-input:focus, .admin-form-select:focus, .admin-form-textarea:focus {
+      border-color: #D4AF37;
+    }
+    .admin-form-textarea { resize: vertical; min-height: 80px; }
+    .admin-save-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.4rem;
+      background: linear-gradient(135deg, #D4AF37, #B8960C);
+      border: none;
+      border-radius: 8px;
+      color: #0a0805;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.15s;
+    }
+    .admin-save-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .admin-delete-btn {
+      padding: 0.4rem 0.75rem;
+      background: rgba(220,50,50,0.08);
+      border: 1px solid rgba(220,50,50,0.2);
+      border-radius: 6px;
+      color: #c0392b;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .admin-delete-btn:hover { background: rgba(220,50,50,0.18); }
+    .admin-add-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1rem;
+      background: rgba(212,175,55,0.1);
+      border: 1px dashed rgba(212,175,55,0.4);
+      border-radius: 8px;
+      color: #8a6e00;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .admin-add-btn:hover { background: rgba(212,175,55,0.18); }
+
+    /* Toaster */
+    #admin-toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: #1a1209;
+      color: #D4AF37;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      padding: 0.75rem 1.25rem;
+      border-radius: 10px;
+      border: 1px solid rgba(212,175,55,0.3);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      transform: translateY(80px);
+      opacity: 0;
+      transition: transform 0.3s, opacity 0.3s;
+      z-index: 9999;
+    }
+    #admin-toast.visible { transform: translateY(0); opacity: 1; }
+
+    /* Stats strip */
+    .admin-stats-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .admin-stat-card {
+      background: #fff;
+      border: 1px solid rgba(212,175,55,0.15);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .admin-stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #D4AF37;
+    }
+    .admin-stat-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      color: #999;
+      margin-top: 0.1rem;
+    }
+
+    /* Collapse form */
+    .admin-add-form {
+      margin-top: 1rem;
+      padding: 1.25rem;
+      background: #fdf9f3;
+      border: 1px solid rgba(212,175,55,0.15);
+      border-radius: 10px;
+    }
+    .admin-add-form-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #555;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Loading spinner */
+    .admin-spinner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem;
+      color: #aaa;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+    }
+
+    /* Mobile overlay */
+    @media (max-width: 768px) {
+      .admin-topbar { padding-left: 1rem; }
+      .admin-sidebar { transform: translateX(-100%); transition: transform 0.3s; }
+      .admin-sidebar.open { transform: translateX(0); }
+      .admin-main { margin-left: 0; }
+      .admin-content { padding: 1rem; }
+      .auth-card { margin: 1rem; padding: 2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== AUTH SCREEN ========== -->
+<div id="auth-screen">
+  <div class="auth-card">
+    <div class="auth-logo">
+      <div class="auth-logo-text">ShokherSrity</div>
+      <div class="auth-subtitle">Admin Panel</div>
+    </div>
+    <form id="login-form" autocomplete="on">
+      <div class="auth-form-group">
+        <label class="auth-label" for="auth-email">Email</label>
+        <input type="email" id="auth-email" class="auth-input" placeholder="admin@example.com" required autocomplete="email">
+      </div>
+      <div class="auth-form-group">
+        <label class="auth-label" for="auth-password">Password</label>
+        <input type="password" id="auth-password" class="auth-input" placeholder="••••••••" required autocomplete="current-password">
+      </div>
+      <button type="submit" class="auth-btn">Sign In</button>
+      <div class="auth-error" id="auth-error"></div>
+    </form>
+  </div>
+</div>
+
+<!-- ========== ADMIN APP ========== -->
+<div id="admin-app">
+
+  <!-- Topbar -->
+  <div class="admin-topbar">
+    <div class="admin-topbar-title" id="panel-title">Dashboard</div>
+    <div class="admin-topbar-right">
+      <span class="admin-user-info" id="admin-email-display"></span>
+      <button class="admin-logout-btn" id="logout-btn">Sign Out</button>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="admin-sidebar-section">
+      <div class="admin-sidebar-label">Overview</div>
+      <button class="admin-nav-item active" data-panel="dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect>
+          <rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect>
+        </svg>
+        Dashboard
+      </button>
+    </div>
+    <div class="admin-sidebar-section">
+      <div class="admin-sidebar-label">Pages</div>
+      <button class="admin-nav-item" data-panel="homepage">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+        Homepage
+      </button>
+      <button class="admin-nav-item" data-panel="gallery">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+          <circle cx="8.5" cy="8.5" r="1.5"></circle>
+          <path d="M21 15l-5-5L5 21"></path>
+        </svg>
+        Gallery
+      </button>
+      <button class="admin-nav-item" data-panel="reels">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="23 7 16 12 23 17 23 7"></polygon>
+          <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+        </svg>
+        Reels
+      </button>
+      <button class="admin-nav-item" data-panel="packages">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+        </svg>
+        Packages
+      </button>
+      <button class="admin-nav-item" data-panel="contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6z"></path>
+        </svg>
+        Contact
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="admin-main">
+    <div class="admin-content">
+
+      <!-- DASHBOARD PANEL -->
+      <div class="admin-panel active" id="panel-dashboard">
+        <h2 class="admin-section-title">Dashboard</h2>
+        <p class="admin-section-subtitle">Overview of all active content nodes</p>
+        <div class="admin-stats-strip" id="dashboard-stats">
+          <div class="admin-stat-card"><div class="admin-stat-num" id="stat-gallery">—</div><div class="admin-stat-label">Gallery Images</div></div>
+          <div class="admin-stat-card"><div class="admin-stat-num" id="stat-reels">—</div><div class="admin-stat-label">Active Reels</div></div>
+          <div class="admin-stat-card"><div class="admin-stat-num" id="stat-packages">—</div><div class="admin-stat-label">Active Packages</div></div>
+          <div class="admin-stat-card"><div class="admin-stat-num" id="stat-tiers">—</div><div class="admin-stat-label">Package Tiers</div></div>
+        </div>
+        <div class="admin-card">
+          <div class="admin-card-header">
+            <div class="admin-card-title">Quick Guide</div>
+          </div>
+          <ul style="font-family:'Inter',sans-serif;font-size:0.875rem;color:#666;line-height:2;padding-left:1.25rem;">
+            <li>Use the <strong>sidebar</strong> to navigate between page sections.</li>
+            <li>Toggle the <strong>isActive switch</strong> on any item to show/hide it on the public site instantly.</li>
+            <li>Use the <strong>Add</strong> forms to insert new gallery images, reels, or packages.</li>
+            <li>All changes are written directly to <strong>Firebase Realtime Database</strong>.</li>
+            <li>Ensure your Firebase security rules have <strong>TARGET_ADMIN_UID</strong> replaced with your UID.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- HOMEPAGE PANEL -->
+      <div class="admin-panel" id="panel-homepage">
+        <h2 class="admin-section-title">Homepage</h2>
+        <p class="admin-section-subtitle">Edit hero, about section, stats, testimonials and CTA</p>
+
+        <div class="admin-card">
+          <div class="admin-card-header"><div class="admin-card-title">Hero Section</div></div>
+          <div class="admin-form-grid" id="hero-form">
+            <div class="admin-form-group">
+              <label class="admin-form-label">Title</label>
+              <input type="text" class="admin-form-input" id="hero-title">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Tagline</label>
+              <input type="text" class="admin-form-input" id="hero-tagline">
+            </div>
+          </div>
+          <button class="admin-save-btn" onclick="saveHero()">Save Hero</button>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header"><div class="admin-card-title">About Section</div></div>
+          <div class="admin-form-grid">
+            <div class="admin-form-group">
+              <label class="admin-form-label">Heading</label>
+              <input type="text" class="admin-form-input" id="about-heading">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Heading Gradient</label>
+              <input type="text" class="admin-form-input" id="about-heading-gradient">
+            </div>
+            <div class="admin-form-group" style="grid-column: 1/-1;">
+              <label class="admin-form-label">Paragraph 1</label>
+              <textarea class="admin-form-textarea" id="about-p1"></textarea>
+            </div>
+            <div class="admin-form-group" style="grid-column: 1/-1;">
+              <label class="admin-form-label">Paragraph 2</label>
+              <textarea class="admin-form-textarea" id="about-p2"></textarea>
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Signature Quote</label>
+              <input type="text" class="admin-form-input" id="about-signature">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Years of Experience (stat)</label>
+              <input type="number" class="admin-form-input" id="about-years">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Weddings Count (stat)</label>
+              <input type="number" class="admin-form-input" id="about-weddings">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Moments Captured (stat)</label>
+              <input type="number" class="admin-form-input" id="about-moments">
+            </div>
+          </div>
+          <button class="admin-save-btn" onclick="saveAbout()">Save About</button>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header"><div class="admin-card-title">Testimonials</div></div>
+          <div id="testimonials-list"><div class="admin-spinner">Loading…</div></div>
+          <div class="admin-add-form" style="margin-top:1.5rem;">
+            <div class="admin-add-form-title">Add Testimonial</div>
+            <div class="admin-form-grid">
+              <div class="admin-form-group" style="grid-column:1/-1;">
+                <label class="admin-form-label">Text</label>
+                <textarea class="admin-form-textarea" id="new-testimonial-text"></textarea>
+              </div>
+              <div class="admin-form-group">
+                <label class="admin-form-label">Author Name</label>
+                <input type="text" class="admin-form-input" id="new-testimonial-name">
+              </div>
+              <div class="admin-form-group">
+                <label class="admin-form-label">Role / Location</label>
+                <input type="text" class="admin-form-input" id="new-testimonial-role">
+              </div>
+              <div class="admin-form-group">
+                <label class="admin-form-label">Initials (2 chars)</label>
+                <input type="text" class="admin-form-input" id="new-testimonial-initials" maxlength="2">
+              </div>
+            </div>
+            <button class="admin-save-btn" onclick="addTestimonial()">Add Testimonial</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- GALLERY PANEL -->
+      <div class="admin-panel" id="panel-gallery">
+        <h2 class="admin-section-title">Gallery</h2>
+        <p class="admin-section-subtitle">Manage photos by category. Toggle visibility or add new images.</p>
+
+        <div class="admin-card">
+          <div class="admin-card-header">
+            <div class="admin-card-title">Filter by Category</div>
+            <select class="admin-form-select" id="gallery-cat-filter" onchange="filterGalleryAdmin(this.value)" style="width:auto;padding:0.4rem 0.75rem;">
+              <option value="all">All</option>
+              <option value="baby">Baby Photoshoot</option>
+              <option value="babyshower">Baby Shower</option>
+              <option value="bride">Bride</option>
+              <option value="engagement">Engagement</option>
+              <option value="reception">Reception</option>
+              <option value="wedding">Wedding</option>
+            </select>
+          </div>
+          <div id="gallery-admin-list"><div class="admin-spinner">Loading…</div></div>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header"><div class="admin-card-title">Add New Image</div></div>
+          <div class="admin-form-grid">
+            <div class="admin-form-group">
+              <label class="admin-form-label">Image Path / URL</label>
+              <input type="text" class="admin-form-input" id="new-img-src" placeholder="attached_assets/category/photo.webp">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Category</label>
+              <select class="admin-form-select" id="new-img-cat">
+                <option value="baby">Baby Photoshoot</option>
+                <option value="babyshower">Baby Shower</option>
+                <option value="bride">Bride</option>
+                <option value="engagement">Engagement</option>
+                <option value="reception">Reception</option>
+                <option value="wedding">Wedding</option>
+              </select>
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Width (px)</label>
+              <input type="number" class="admin-form-input" id="new-img-width" placeholder="4000">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Height (px)</label>
+              <input type="number" class="admin-form-input" id="new-img-height" placeholder="6000">
+            </div>
+          </div>
+          <button class="admin-save-btn" onclick="addGalleryImage()">Add Image</button>
+        </div>
+      </div>
+
+      <!-- REELS PANEL -->
+      <div class="admin-panel" id="panel-reels">
+        <h2 class="admin-section-title">Reels</h2>
+        <p class="admin-section-subtitle">Manage cinematic video reels. Toggle visibility or add new videos.</p>
+
+        <div class="admin-card">
+          <div id="reels-admin-list"><div class="admin-spinner">Loading…</div></div>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header"><div class="admin-card-title">Add New Reel</div></div>
+          <div class="admin-form-grid">
+            <div class="admin-form-group">
+              <label class="admin-form-label">Title</label>
+              <input type="text" class="admin-form-input" id="new-reel-title">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Description</label>
+              <input type="text" class="admin-form-input" id="new-reel-desc">
+            </div>
+            <div class="admin-form-group" style="grid-column:1/-1;">
+              <label class="admin-form-label">Video Path / URL</label>
+              <input type="text" class="admin-form-input" id="new-reel-src" placeholder="attached_assets/video/myreel.mp4">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Order (display position)</label>
+              <input type="number" class="admin-form-input" id="new-reel-order" placeholder="4">
+            </div>
+          </div>
+          <button class="admin-save-btn" onclick="addReel()">Add Reel</button>
+        </div>
+      </div>
+
+      <!-- PACKAGES PANEL -->
+      <div class="admin-panel" id="panel-packages">
+        <h2 class="admin-section-title">Packages</h2>
+        <p class="admin-section-subtitle">Manage tiers and individual packages. Toggle visibility or edit details.</p>
+        <div id="packages-admin-list"><div class="admin-spinner">Loading…</div></div>
+      </div>
+
+      <!-- CONTACT PANEL -->
+      <div class="admin-panel" id="panel-contact">
+        <h2 class="admin-section-title">Contact Page</h2>
+        <p class="admin-section-subtitle">Update contact information, business hours and stats.</p>
+
+        <div class="admin-card">
+          <div class="admin-card-header"><div class="admin-card-title">Contact Info</div></div>
+          <div class="admin-form-grid">
+            <div class="admin-form-group">
+              <label class="admin-form-label">Phone 1 Name</label>
+              <input type="text" class="admin-form-input" id="c-phone1-name">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Phone 1 (display)</label>
+              <input type="text" class="admin-form-input" id="c-phone1">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Phone 1 (raw, for href)</label>
+              <input type="text" class="admin-form-input" id="c-phone1-raw">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Phone 2 Name</label>
+              <input type="text" class="admin-form-input" id="c-phone2-name">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Phone 2 (display)</label>
+              <input type="text" class="admin-form-input" id="c-phone2">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Phone 2 (raw, for href)</label>
+              <input type="text" class="admin-form-input" id="c-phone2-raw">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Email</label>
+              <input type="email" class="admin-form-input" id="c-email">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Location</label>
+              <input type="text" class="admin-form-input" id="c-location">
+            </div>
+            <div class="admin-form-group" style="grid-column:1/-1;">
+              <label class="admin-form-label">Google Maps Embed src URL</label>
+              <input type="url" class="admin-form-input" id="c-map-src">
+            </div>
+          </div>
+          <button class="admin-save-btn" onclick="saveContactInfo()">Save Contact Info</button>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header"><div class="admin-card-title">Business Hours</div></div>
+          <div class="admin-form-grid">
+            <div class="admin-form-group">
+              <label class="admin-form-label">Monday – Friday</label>
+              <input type="text" class="admin-form-input" id="c-weekdays">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Saturday</label>
+              <input type="text" class="admin-form-input" id="c-saturday">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Sunday</label>
+              <input type="text" class="admin-form-input" id="c-sunday">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Wedding Days</label>
+              <input type="text" class="admin-form-input" id="c-wedding">
+            </div>
+          </div>
+          <button class="admin-save-btn" onclick="saveBusinessHours()">Save Hours</button>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header"><div class="admin-card-title">Stats (Trusted by Couples)</div></div>
+          <div class="admin-form-grid">
+            <div class="admin-form-group">
+              <label class="admin-form-label">Satisfaction %</label>
+              <input type="text" class="admin-form-input" id="c-satisfaction">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Experience</label>
+              <input type="text" class="admin-form-input" id="c-experience">
+            </div>
+            <div class="admin-form-group">
+              <label class="admin-form-label">Weddings</label>
+              <input type="text" class="admin-form-input" id="c-weddings-stat">
+            </div>
+          </div>
+          <button class="admin-save-btn" onclick="saveContactStats()">Save Stats</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<!-- Toast -->
+<div id="admin-toast"></div>
+
+<!-- Firebase SDKs (compat) -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="firebase-config.js"></script>
+
+<script src="admin.js"></script>
+</body>
+</html>

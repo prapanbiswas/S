@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "homepage": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'TARGET_ADMIN_UID'"
+    },
+    "gallery_page": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'TARGET_ADMIN_UID'"
+    },
+    "reel_page": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'TARGET_ADMIN_UID'"
+    },
+    "package_page": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'TARGET_ADMIN_UID'"
+    },
+    "contact_page": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'TARGET_ADMIN_UID'"
+    },
+    "$other": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}

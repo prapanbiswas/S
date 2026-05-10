@@ -1,0 +1,1743 @@
+{
+  "homepage": {
+    "hero": {
+      "title": "ShokherSrity",
+      "tagline": "Capture your best moment",
+      "landscape_image": "attached_assets/L.webp",
+      "portrait_image": "attached_assets/Wedding Photoshooot/19.webp",
+      "isActive": true
+    },
+    "about_section": {
+      "subheading": "About Us",
+      "heading": "Where Every Moment",
+      "heading_gradient": "Becomes Art",
+      "paragraph_1": "At ShokherSrity, we believe that wedding photography is more than just capturing images - it's about preserving emotions, telling stories, and creating heirlooms that will be treasured for generations.",
+      "paragraph_2": "Led by the talented duo Kowsik Saha and Dip Pal, our team brings together technical excellence and artistic vision. With over 5 years of experience and 200+ weddings captured, we understand the nuances of Bangladeshi wedding traditions while adding a contemporary, cinematic touch.",
+      "signature": "\"Capturing the essence of love, one frame at a time.\"",
+      "about_image": "attached_assets/Reception/1.webp",
+      "stat_years": 5,
+      "stat_weddings": 200,
+      "stat_moments": 20000,
+      "isActive": true
+    },
+    "testimonials": {
+      "testimonial_001": {
+        "text": "ShokherSrity captured our wedding day so beautifully that every time we look at the photos, we relive those magical moments. The attention to detail and the artistic vision exceeded all our expectations.",
+        "author_name": "Sarah & Rahul",
+        "author_role": "Dhaka, 2023",
+        "author_initials": "SR",
+        "rating": 5,
+        "isActive": true
+      },
+      "testimonial_002": {
+        "text": "From the pre-wedding shoot to the main event, Kowsik and Dip were incredibly professional and creative. They made us feel comfortable and captured our personalities perfectly.",
+        "author_name": "Nadia & Asif",
+        "author_role": "Chittagong, 2023",
+        "author_initials": "NA",
+        "rating": 5,
+        "isActive": true
+      },
+      "testimonial_003": {
+        "text": "The video and photo quality was outstanding! They captured candid moments we didn't even know happened. ShokherSrity truly are artists behind the camera. Highly recommended!",
+        "author_name": "Farah & Adil",
+        "author_role": "Sylhet, 2024",
+        "author_initials": "FA",
+        "rating": 5,
+        "isActive": true
+      }
+    },
+    "cta_section": {
+      "heading": "Ready to Capture Your",
+      "heading_gradient": "Special Day?",
+      "body": "Let's create something beautiful together. Book a consultation to discuss your vision and let us bring it to life.",
+      "isActive": true
+    }
+  },
+  "gallery_page": {
+    "baby": {
+      "img_001": {
+        "title": "Baby 1",
+        "image_source": "attached_assets/Baby Photoshoot/015.webp",
+        "width": 3912,
+        "height": 5868,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_002": {
+        "title": "Baby 2",
+        "image_source": "attached_assets/Baby Photoshoot/016.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_003": {
+        "title": "Baby 3",
+        "image_source": "attached_assets/Baby Photoshoot/017.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_004": {
+        "title": "Baby 4",
+        "image_source": "attached_assets/Baby Photoshoot/03.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_005": {
+        "title": "Baby 5",
+        "image_source": "attached_assets/Baby Photoshoot/04.webp",
+        "width": 5584,
+        "height": 3723,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_006": {
+        "title": "Baby 6",
+        "image_source": "attached_assets/Baby Photoshoot/05.webp",
+        "width": 5653,
+        "height": 3769,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_007": {
+        "title": "Baby 7",
+        "image_source": "attached_assets/Baby Photoshoot/09.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_008": {
+        "title": "Baby 8",
+        "image_source": "attached_assets/Baby Photoshoot/1.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_009": {
+        "title": "Baby 9",
+        "image_source": "attached_assets/Baby Photoshoot/11.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_010": {
+        "title": "Baby 10",
+        "image_source": "attached_assets/Baby Photoshoot/13.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_011": {
+        "title": "Baby 11",
+        "image_source": "attached_assets/Baby Photoshoot/14.webp",
+        "width": 3936,
+        "height": 2624,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_012": {
+        "title": "Baby 12",
+        "image_source": "attached_assets/Baby Photoshoot/15.webp",
+        "width": 5965,
+        "height": 3977,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_013": {
+        "title": "Baby 13",
+        "image_source": "attached_assets/Baby Photoshoot/16.webp",
+        "width": 3833,
+        "height": 5749,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_014": {
+        "title": "Baby 14",
+        "image_source": "attached_assets/Baby Photoshoot/17.webp",
+        "width": 5904,
+        "height": 3936,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_015": {
+        "title": "Baby 15",
+        "image_source": "attached_assets/Baby Photoshoot/19.webp",
+        "width": 5667,
+        "height": 3778,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_016": {
+        "title": "Baby 16",
+        "image_source": "attached_assets/Baby Photoshoot/2.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_017": {
+        "title": "Baby 17",
+        "image_source": "attached_assets/Baby Photoshoot/3.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_018": {
+        "title": "Baby 18",
+        "image_source": "attached_assets/Baby Photoshoot/4.webp",
+        "width": 3963,
+        "height": 5945,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_019": {
+        "title": "Baby 19",
+        "image_source": "attached_assets/Baby Photoshoot/5.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_020": {
+        "title": "Baby 20",
+        "image_source": "attached_assets/Baby Photoshoot/7.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_021": {
+        "title": "Baby 21",
+        "image_source": "attached_assets/Baby Photoshoot/8.webp",
+        "width": 5825,
+        "height": 3883,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      },
+      "img_022": {
+        "title": "Baby 22",
+        "image_source": "attached_assets/Baby Photoshoot/9.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "baby",
+        "label": "Baby",
+        "isActive": true
+      }
+    },
+    "babyshower": {
+      "img_001": {
+        "title": "Babyshower 1",
+        "image_source": "attached_assets/Baby Shower/0003.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_002": {
+        "title": "Babyshower 2",
+        "image_source": "attached_assets/Baby Shower/003.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_003": {
+        "title": "Babyshower 3",
+        "image_source": "attached_assets/Baby Shower/01.webp",
+        "width": 3801,
+        "height": 5702,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_004": {
+        "title": "Babyshower 4",
+        "image_source": "attached_assets/Baby Shower/010.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_005": {
+        "title": "Babyshower 5",
+        "image_source": "attached_assets/Baby Shower/011.webp",
+        "width": 5581,
+        "height": 3721,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_006": {
+        "title": "Babyshower 6",
+        "image_source": "attached_assets/Baby Shower/02.webp",
+        "width": 3953,
+        "height": 5930,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_007": {
+        "title": "Babyshower 7",
+        "image_source": "attached_assets/Baby Shower/03.webp",
+        "width": 3936,
+        "height": 2624,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_008": {
+        "title": "Babyshower 8",
+        "image_source": "attached_assets/Baby Shower/04.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_009": {
+        "title": "Babyshower 9",
+        "image_source": "attached_assets/Baby Shower/10.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_010": {
+        "title": "Babyshower 10",
+        "image_source": "attached_assets/Baby Shower/11.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_011": {
+        "title": "Babyshower 11",
+        "image_source": "attached_assets/Baby Shower/13.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_012": {
+        "title": "Babyshower 12",
+        "image_source": "attached_assets/Baby Shower/16.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_013": {
+        "title": "Babyshower 13",
+        "image_source": "attached_assets/Baby Shower/19.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_014": {
+        "title": "Babyshower 14",
+        "image_source": "attached_assets/Baby Shower/2.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_015": {
+        "title": "Babyshower 15",
+        "image_source": "attached_assets/Baby Shower/20.webp",
+        "width": 3901,
+        "height": 5852,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_016": {
+        "title": "Babyshower 16",
+        "image_source": "attached_assets/Baby Shower/3.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_017": {
+        "title": "Babyshower 17",
+        "image_source": "attached_assets/Baby Shower/5.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_018": {
+        "title": "Babyshower 18",
+        "image_source": "attached_assets/Baby Shower/7.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_019": {
+        "title": "Babyshower 19",
+        "image_source": "attached_assets/Baby Shower/8.webp",
+        "width": 3945,
+        "height": 5917,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      },
+      "img_020": {
+        "title": "Babyshower 20",
+        "image_source": "attached_assets/Baby Shower/9.webp",
+        "width": 3924,
+        "height": 5886,
+        "category": "babyshower",
+        "label": "Babyshower",
+        "isActive": true
+      }
+    },
+    "bride": {
+      "img_001": {
+        "title": "Bride 1",
+        "image_source": "attached_assets/Bride Photoshoot/0003.webp",
+        "width": 1080,
+        "height": 1620,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_002": {
+        "title": "Bride 2",
+        "image_source": "attached_assets/Bride Photoshoot/0004.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_003": {
+        "title": "Bride 3",
+        "image_source": "attached_assets/Bride Photoshoot/0010.webp",
+        "width": 5829,
+        "height": 3886,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_004": {
+        "title": "Bride 4",
+        "image_source": "attached_assets/Bride Photoshoot/003.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_005": {
+        "title": "Bride 5",
+        "image_source": "attached_assets/Bride Photoshoot/004.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_006": {
+        "title": "Bride 6",
+        "image_source": "attached_assets/Bride Photoshoot/007.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_007": {
+        "title": "Bride 7",
+        "image_source": "attached_assets/Bride Photoshoot/01.webp",
+        "width": 3911,
+        "height": 5866,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_008": {
+        "title": "Bride 8",
+        "image_source": "attached_assets/Bride Photoshoot/010.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_009": {
+        "title": "Bride 9",
+        "image_source": "attached_assets/Bride Photoshoot/012.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_010": {
+        "title": "Bride 10",
+        "image_source": "attached_assets/Bride Photoshoot/013.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_011": {
+        "title": "Bride 11",
+        "image_source": "attached_assets/Bride Photoshoot/014.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_012": {
+        "title": "Bride 12",
+        "image_source": "attached_assets/Bride Photoshoot/015.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_013": {
+        "title": "Bride 13",
+        "image_source": "attached_assets/Bride Photoshoot/016.webp",
+        "width": 3774,
+        "height": 5661,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_014": {
+        "title": "Bride 14",
+        "image_source": "attached_assets/Bride Photoshoot/019.webp",
+        "width": 2048,
+        "height": 1366,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_015": {
+        "title": "Bride 15",
+        "image_source": "attached_assets/Bride Photoshoot/02.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_016": {
+        "title": "Bride 16",
+        "image_source": "attached_assets/Bride Photoshoot/03.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_017": {
+        "title": "Bride 17",
+        "image_source": "attached_assets/Bride Photoshoot/04.webp",
+        "width": 5603,
+        "height": 3735,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_018": {
+        "title": "Bride 18",
+        "image_source": "attached_assets/Bride Photoshoot/05.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_019": {
+        "title": "Bride 19",
+        "image_source": "attached_assets/Bride Photoshoot/06.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_020": {
+        "title": "Bride 20",
+        "image_source": "attached_assets/Bride Photoshoot/07.webp",
+        "width": 3967,
+        "height": 5950,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_021": {
+        "title": "Bride 21",
+        "image_source": "attached_assets/Bride Photoshoot/10.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_022": {
+        "title": "Bride 22",
+        "image_source": "attached_assets/Bride Photoshoot/11.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_023": {
+        "title": "Bride 23",
+        "image_source": "attached_assets/Bride Photoshoot/12.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_024": {
+        "title": "Bride 24",
+        "image_source": "attached_assets/Bride Photoshoot/13.webp",
+        "width": 3967,
+        "height": 5950,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_025": {
+        "title": "Bride 25",
+        "image_source": "attached_assets/Bride Photoshoot/14.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_026": {
+        "title": "Bride 26",
+        "image_source": "attached_assets/Bride Photoshoot/15.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_027": {
+        "title": "Bride 27",
+        "image_source": "attached_assets/Bride Photoshoot/16.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_028": {
+        "title": "Bride 28",
+        "image_source": "attached_assets/Bride Photoshoot/17.webp",
+        "width": 3875,
+        "height": 5813,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_029": {
+        "title": "Bride 29",
+        "image_source": "attached_assets/Bride Photoshoot/18.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_030": {
+        "title": "Bride 30",
+        "image_source": "attached_assets/Bride Photoshoot/19.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_031": {
+        "title": "Bride 31",
+        "image_source": "attached_assets/Bride Photoshoot/23.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_032": {
+        "title": "Bride 32",
+        "image_source": "attached_assets/Bride Photoshoot/27.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_033": {
+        "title": "Bride 33",
+        "image_source": "attached_assets/Bride Photoshoot/3.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_034": {
+        "title": "Bride 34",
+        "image_source": "attached_assets/Bride Photoshoot/34.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_035": {
+        "title": "Bride 35",
+        "image_source": "attached_assets/Bride Photoshoot/36.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_036": {
+        "title": "Bride 36",
+        "image_source": "attached_assets/Bride Photoshoot/38.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_037": {
+        "title": "Bride 37",
+        "image_source": "attached_assets/Bride Photoshoot/4.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_038": {
+        "title": "Bride 38",
+        "image_source": "attached_assets/Bride Photoshoot/40.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_039": {
+        "title": "Bride 39",
+        "image_source": "attached_assets/Bride Photoshoot/41.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_040": {
+        "title": "Bride 40",
+        "image_source": "attached_assets/Bride Photoshoot/5.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_041": {
+        "title": "Bride 41",
+        "image_source": "attached_assets/Bride Photoshoot/6.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_042": {
+        "title": "Bride 42",
+        "image_source": "attached_assets/Bride Photoshoot/7.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      },
+      "img_043": {
+        "title": "Bride 43",
+        "image_source": "attached_assets/Bride Photoshoot/9.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "bride",
+        "label": "Bride",
+        "isActive": true
+      }
+    },
+    "engagement": {
+      "img_001": {
+        "title": "Engagement 1",
+        "image_source": "attached_assets/Engegment Photoshoot/01.webp",
+        "width": 5768,
+        "height": 3845,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_002": {
+        "title": "Engagement 2",
+        "image_source": "attached_assets/Engegment Photoshoot/04.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_003": {
+        "title": "Engagement 3",
+        "image_source": "attached_assets/Engegment Photoshoot/05.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_004": {
+        "title": "Engagement 4",
+        "image_source": "attached_assets/Engegment Photoshoot/07.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_005": {
+        "title": "Engagement 5",
+        "image_source": "attached_assets/Engegment Photoshoot/1.webp",
+        "width": 3953,
+        "height": 5929,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_006": {
+        "title": "Engagement 6",
+        "image_source": "attached_assets/Engegment Photoshoot/12.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_007": {
+        "title": "Engagement 7",
+        "image_source": "attached_assets/Engegment Photoshoot/13.webp",
+        "width": 3967,
+        "height": 5951,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_008": {
+        "title": "Engagement 8",
+        "image_source": "attached_assets/Engegment Photoshoot/16.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_009": {
+        "title": "Engagement 9",
+        "image_source": "attached_assets/Engegment Photoshoot/2.webp",
+        "width": 3879,
+        "height": 5818,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_010": {
+        "title": "Engagement 10",
+        "image_source": "attached_assets/Engegment Photoshoot/3.webp",
+        "width": 5894,
+        "height": 3929,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_011": {
+        "title": "Engagement 11",
+        "image_source": "attached_assets/Engegment Photoshoot/4.webp",
+        "width": 5388,
+        "height": 3592,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_012": {
+        "title": "Engagement 12",
+        "image_source": "attached_assets/Engegment Photoshoot/5.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_013": {
+        "title": "Engagement 13",
+        "image_source": "attached_assets/Engegment Photoshoot/6.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_014": {
+        "title": "Engagement 14",
+        "image_source": "attached_assets/Engegment Photoshoot/7.webp",
+        "width": 3923,
+        "height": 5884,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_015": {
+        "title": "Engagement 15",
+        "image_source": "attached_assets/Engegment Photoshoot/8.webp",
+        "width": 3869,
+        "height": 5804,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      },
+      "img_016": {
+        "title": "Engagement 16",
+        "image_source": "attached_assets/Engegment Photoshoot/9.webp",
+        "width": 3858,
+        "height": 2572,
+        "category": "engagement",
+        "label": "Engagement",
+        "isActive": true
+      }
+    },
+    "reception": {
+      "img_001": {
+        "title": "Reception 1",
+        "image_source": "attached_assets/Reception/0003.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_002": {
+        "title": "Reception 2",
+        "image_source": "attached_assets/Reception/003.webp",
+        "width": 3972,
+        "height": 5958,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_003": {
+        "title": "Reception 3",
+        "image_source": "attached_assets/Reception/011.webp",
+        "width": 1366,
+        "height": 2048,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_004": {
+        "title": "Reception 4",
+        "image_source": "attached_assets/Reception/012.webp",
+        "width": 1080,
+        "height": 1620,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_005": {
+        "title": "Reception 5",
+        "image_source": "attached_assets/Reception/017.webp",
+        "width": 2048,
+        "height": 1366,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_006": {
+        "title": "Reception 6",
+        "image_source": "attached_assets/Reception/03.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_007": {
+        "title": "Reception 7",
+        "image_source": "attached_assets/Reception/04.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_008": {
+        "title": "Reception 8",
+        "image_source": "attached_assets/Reception/08.webp",
+        "width": 3851,
+        "height": 5776,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_009": {
+        "title": "Reception 9",
+        "image_source": "attached_assets/Reception/1.webp",
+        "width": 3472,
+        "height": 5208,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_010": {
+        "title": "Reception 10",
+        "image_source": "attached_assets/Reception/11.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_011": {
+        "title": "Reception 11",
+        "image_source": "attached_assets/Reception/12.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_012": {
+        "title": "Reception 12",
+        "image_source": "attached_assets/Reception/14.webp",
+        "width": 3956,
+        "height": 5934,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_013": {
+        "title": "Reception 13",
+        "image_source": "attached_assets/Reception/15.webp",
+        "width": 3640,
+        "height": 5460,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_014": {
+        "title": "Reception 14",
+        "image_source": "attached_assets/Reception/16.webp",
+        "width": 3823,
+        "height": 5735,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_015": {
+        "title": "Reception 15",
+        "image_source": "attached_assets/Reception/17.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_016": {
+        "title": "Reception 16",
+        "image_source": "attached_assets/Reception/19.webp",
+        "width": 3249,
+        "height": 4874,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_017": {
+        "title": "Reception 17",
+        "image_source": "attached_assets/Reception/2.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_018": {
+        "title": "Reception 18",
+        "image_source": "attached_assets/Reception/3.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_019": {
+        "title": "Reception 19",
+        "image_source": "attached_assets/Reception/4.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_020": {
+        "title": "Reception 20",
+        "image_source": "attached_assets/Reception/5.webp",
+        "width": 3851,
+        "height": 5777,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_021": {
+        "title": "Reception 21",
+        "image_source": "attached_assets/Reception/7.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_022": {
+        "title": "Reception 22",
+        "image_source": "attached_assets/Reception/8.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      },
+      "img_023": {
+        "title": "Reception 23",
+        "image_source": "attached_assets/Reception/9.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "reception",
+        "label": "Reception",
+        "isActive": true
+      }
+    },
+    "wedding": {
+      "img_001": {
+        "title": "Wedding 1",
+        "image_source": "attached_assets/Wedding Photoshooot/001.webp",
+        "width": 4672,
+        "height": 7008,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_002": {
+        "title": "Wedding 2",
+        "image_source": "attached_assets/Wedding Photoshooot/014.webp",
+        "width": 5930,
+        "height": 3953,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_003": {
+        "title": "Wedding 3",
+        "image_source": "attached_assets/Wedding Photoshooot/02.webp",
+        "width": 2624,
+        "height": 3936,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_004": {
+        "title": "Wedding 4",
+        "image_source": "attached_assets/Wedding Photoshooot/020.webp",
+        "width": 2624,
+        "height": 3936,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_005": {
+        "title": "Wedding 5",
+        "image_source": "attached_assets/Wedding Photoshooot/021.webp",
+        "width": 5166,
+        "height": 7745,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_006": {
+        "title": "Wedding 6",
+        "image_source": "attached_assets/Wedding Photoshooot/022.webp",
+        "width": 6000,
+        "height": 4000,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_007": {
+        "title": "Wedding 7",
+        "image_source": "attached_assets/Wedding Photoshooot/03.webp",
+        "width": 5281,
+        "height": 7918,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_008": {
+        "title": "Wedding 8",
+        "image_source": "attached_assets/Wedding Photoshooot/04.webp",
+        "width": 5811,
+        "height": 3874,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_009": {
+        "title": "Wedding 9",
+        "image_source": "attached_assets/Wedding Photoshooot/07.webp",
+        "width": 4568,
+        "height": 6852,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_010": {
+        "title": "Wedding 10",
+        "image_source": "attached_assets/Wedding Photoshooot/08.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_011": {
+        "title": "Wedding 11",
+        "image_source": "attached_assets/Wedding Photoshooot/1.webp",
+        "width": 4503,
+        "height": 6754,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_012": {
+        "title": "Wedding 12",
+        "image_source": "attached_assets/Wedding Photoshooot/11.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_013": {
+        "title": "Wedding 13",
+        "image_source": "attached_assets/Wedding Photoshooot/13.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_014": {
+        "title": "Wedding 14",
+        "image_source": "attached_assets/Wedding Photoshooot/14.webp",
+        "width": 3905,
+        "height": 5858,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_015": {
+        "title": "Wedding 15",
+        "image_source": "attached_assets/Wedding Photoshooot/15.webp",
+        "width": 5813,
+        "height": 3875,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_016": {
+        "title": "Wedding 16",
+        "image_source": "attached_assets/Wedding Photoshooot/16.webp",
+        "width": 3923,
+        "height": 5884,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_017": {
+        "title": "Wedding 17",
+        "image_source": "attached_assets/Wedding Photoshooot/17.webp",
+        "width": 2184,
+        "height": 3276,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_018": {
+        "title": "Wedding 18",
+        "image_source": "attached_assets/Wedding Photoshooot/18.webp",
+        "width": 5954,
+        "height": 3969,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_019": {
+        "title": "Wedding 19",
+        "image_source": "attached_assets/Wedding Photoshooot/19.webp",
+        "width": 3956,
+        "height": 5934,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_020": {
+        "title": "Wedding 20",
+        "image_source": "attached_assets/Wedding Photoshooot/20.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_021": {
+        "title": "Wedding 21",
+        "image_source": "attached_assets/Wedding Photoshooot/21.webp",
+        "width": 3889,
+        "height": 5834,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_022": {
+        "title": "Wedding 22",
+        "image_source": "attached_assets/Wedding Photoshooot/22.webp",
+        "width": 3901,
+        "height": 5851,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_023": {
+        "title": "Wedding 23",
+        "image_source": "attached_assets/Wedding Photoshooot/26.webp",
+        "width": 5269,
+        "height": 7900,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_024": {
+        "title": "Wedding 24",
+        "image_source": "attached_assets/Wedding Photoshooot/27.webp",
+        "width": 5239,
+        "height": 7854,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_025": {
+        "title": "Wedding 25",
+        "image_source": "attached_assets/Wedding Photoshooot/28.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_026": {
+        "title": "Wedding 26",
+        "image_source": "attached_assets/Wedding Photoshooot/29.webp",
+        "width": 1366,
+        "height": 2048,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_027": {
+        "title": "Wedding 27",
+        "image_source": "attached_assets/Wedding Photoshooot/31.webp",
+        "width": 1707,
+        "height": 2560,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_028": {
+        "title": "Wedding 28",
+        "image_source": "attached_assets/Wedding Photoshooot/4.webp",
+        "width": 4464,
+        "height": 6696,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_029": {
+        "title": "Wedding 29",
+        "image_source": "attached_assets/Wedding Photoshooot/6.webp",
+        "width": 3953,
+        "height": 5929,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_030": {
+        "title": "Wedding 30",
+        "image_source": "attached_assets/Wedding Photoshooot/7.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_031": {
+        "title": "Wedding 31",
+        "image_source": "attached_assets/Wedding Photoshooot/8.webp",
+        "width": 4000,
+        "height": 6000,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      },
+      "img_032": {
+        "title": "Wedding 32",
+        "image_source": "attached_assets/Wedding Photoshooot/9.webp",
+        "width": 3884,
+        "height": 5826,
+        "category": "wedding",
+        "label": "Wedding",
+        "isActive": true
+      }
+    }
+  },
+  "reel_page": {
+    "videos": {
+      "reel_001": {
+        "title": "Cinematic Wedding Reel",
+        "description": "An elegant dance of love captured in every frame ✨",
+        "video_source": "attached_assets/video/06 Reels.mp4",
+        "order": 1,
+        "isActive": true
+      },
+      "reel_002": {
+        "title": "The Grand Reception",
+        "description": "Where elegance meets celebration 💫",
+        "video_source": "attached_assets/video/Reels.mp4",
+        "order": 2,
+        "isActive": true
+      },
+      "reel_003": {
+        "title": "Beautiful Details",
+        "description": "Telling your love story frame by frame 🎬",
+        "video_source": "attached_assets/video/reels44.mp4",
+        "order": 3,
+        "isActive": true
+      }
+    }
+  },
+  "package_page": {
+    "tiers": {
+      "standard_tier": {
+        "tier_name": "Standard Tier",
+        "tier_label": "Essential Collection",
+        "tier_id": "packages-standard",
+        "order": 1,
+        "isActive": true,
+        "packages": {
+          "silver": {
+            "name": "Silver",
+            "price": "৳15,000",
+            "price_unit": "/ day",
+            "price_note": "Perfect for intimate ceremonies",
+            "icon_type": "camera",
+            "is_featured": false,
+            "badge": "",
+            "is_exclusive": false,
+            "whatsapp_message": "Hello! I want to inquire about the Silver package. Please share more details.",
+            "btn_id": "btn-silver",
+            "features": [
+              "1 Professional Photographer",
+              "1 Cinematographer",
+              "Unlimited Photo Clicks",
+              "100 Specially Edited Photos",
+              "50 Photo Prints (4R)",
+              "1 Cinematic Promo Video",
+              "1 Full Event Video",
+              "5 Hours Coverage",
+              "All Photos & Videos on Pen-drive"
+            ],
+            "isActive": true,
+            "order": 1
+          },
+          "golden": {
+            "name": "Golden",
+            "price": "৳20,000",
+            "price_unit": "/ day",
+            "price_note": "Our best-selling package",
+            "icon_type": "star",
+            "is_featured": true,
+            "badge": "Most Popular",
+            "is_exclusive": false,
+            "whatsapp_message": "Hello! I want to inquire about the Golden package. Please share more details.",
+            "btn_id": "btn-golden",
+            "features": [
+              "2 Professional Photographers",
+              "1 Cinematographer",
+              "Unlimited Photo Clicks",
+              "150 Specially Edited Photos",
+              "75 Photo Prints (4R)",
+              "1 Cinematic Promo Video",
+              "1 Full Event Video",
+              "5 Hours Coverage",
+              "All Photos & Videos on Pen-drive"
+            ],
+            "isActive": true,
+            "order": 2
+          },
+          "platinum": {
+            "name": "Platinum",
+            "price": "৳25,000",
+            "price_unit": "/ day",
+            "price_note": "The ultimate experience",
+            "icon_type": "award",
+            "is_featured": false,
+            "badge": "",
+            "is_exclusive": false,
+            "whatsapp_message": "Hello! I want to inquire about the Platinum package. Please share more details.",
+            "btn_id": "btn-platinum",
+            "features": [
+              "2 Professional Photographers",
+              "2 Cinematographers",
+              "Unlimited Photo Clicks",
+              "200 Specially Edited Photos",
+              "100 Photo Prints + Premium Album",
+              "1 Cinematic Promo Video",
+              "1 Full Event Video",
+              "6 Hours Coverage",
+              "All Photos & Videos on Pen-drive"
+            ],
+            "isActive": true,
+            "order": 3
+          }
+        }
+      },
+      "premium_tier": {
+        "tier_name": "Premium Tier",
+        "tier_label": "Elevated Elegance",
+        "tier_id": "packages-premium",
+        "order": 2,
+        "isActive": true,
+        "packages": {
+          "sapphire": {
+            "name": "Sapphire",
+            "price": "৳30,000",
+            "price_unit": "/ day",
+            "price_note": "A premium artistic approach",
+            "icon_type": "star-polygon",
+            "is_featured": true,
+            "badge": "Best Value",
+            "is_exclusive": false,
+            "whatsapp_message": "Hello! I want to inquire about the Sapphire package. Please share more details.",
+            "btn_id": "btn-sapphire",
+            "features": [
+              "2 Top Photographers",
+              "1 Top Cinematographer",
+              "200 Specially Edited Photos",
+              "1 Cinematic Promo",
+              "1 Full Event Video",
+              "6 Hours Coverage",
+              "1 Day Drone Coverage [Complementary]",
+              "1 Premium Photobook (80-100 Photos)",
+              "1 (12R) Photo Print without Frame",
+              "All Photos & Videos on Pen-drive"
+            ],
+            "complementary_note": "* Drone coverage complementary when you book a full wedding event",
+            "isActive": true,
+            "order": 1
+          },
+          "emerald": {
+            "name": "Emerald",
+            "price": "৳40,000",
+            "price_unit": "/ day",
+            "price_note": "Opulent wedding coverage",
+            "icon_type": "star-polygon",
+            "is_featured": false,
+            "badge": "",
+            "is_exclusive": false,
+            "whatsapp_message": "Hello! I want to inquire about the Emerald package. Please share more details.",
+            "btn_id": "btn-emerald",
+            "features": [
+              "2 Top Photographers",
+              "2 Top Cinematographers",
+              "250 Specially Edited Photos",
+              "1 Cinematic Promo & 1 Trendy Reel",
+              "1 Full Event Video",
+              "6 Hours Coverage",
+              "1 Day Drone Coverage [Complementary]",
+              "1 Premium Photobook (120-140 Photos)",
+              "1 (12R) Photo Print without Frame",
+              "All Photos & Videos on Pen-drive"
+            ],
+            "complementary_note": "* Drone coverage complementary when you book a full wedding event",
+            "isActive": true,
+            "order": 2
+          }
+        }
+      },
+      "exclusive_tier": {
+        "tier_name": "Exclusive Tier",
+        "tier_label": "Unparalleled Excellence",
+        "tier_id": "packages-exclusive",
+        "order": 3,
+        "isActive": true,
+        "packages": {
+          "diamond": {
+            "name": "Diamond",
+            "price": "৳65,000",
+            "price_unit": "/ day",
+            "price_note": "Impeccable, timeless storytelling",
+            "icon_type": "diamond",
+            "is_featured": true,
+            "badge": "VIP Exclusive",
+            "is_exclusive": true,
+            "whatsapp_message": "Hello! I want to inquire about the Diamond package. Please share more details.",
+            "btn_id": "btn-diamond",
+            "features": [
+              "3 Top Photographers",
+              "2 Top Cinematographers",
+              "300 Specially Edited Photos",
+              "1 Cinematic Promo & 1 Trendy Reel",
+              "1 Full Event Video",
+              "6 Hours Coverage",
+              "Every Day Drone Coverage",
+              "Pre/Post-Wedding Shoot [Complementary]",
+              "1 Imported Premium Photobook",
+              "1 (20L) Photo Print without Frame",
+              "All Photos & Videos on Pen-drive"
+            ],
+            "complementary_note": "* Pre/Post-wedding shoot complementary when you book a full wedding event",
+            "isActive": true,
+            "order": 1
+          },
+          "signature": {
+            "name": "Signature",
+            "price": "৳80,000",
+            "price_unit": "/ day",
+            "price_note": "For those who want it all",
+            "icon_type": "star",
+            "is_featured": false,
+            "badge": "",
+            "is_exclusive": true,
+            "whatsapp_message": "Hello! I want to inquire about the Signature package. Please share more details.",
+            "btn_id": "btn-signature",
+            "features": [
+              "3 Top Photographers",
+              "3 Top Cinematographers",
+              "300 Specially Edited Photos",
+              "2 Cinematic Promo & 2 Trendy Reel",
+              "1 Full Event Video",
+              "8 Hours Coverage",
+              "Every Day Drone Coverage",
+              "Pre/Post-Wedding Shoot [Complementary]",
+              "1 Imported Photobook (180-200 Photos)",
+              "1 (20L) Framed Print",
+              "1 Coffee Table Book",
+              "All Photos & Videos on Pen-drive"
+            ],
+            "complementary_note": "* Pre/Post-wedding shoot complementary when you book a full wedding event",
+            "isActive": true,
+            "order": 2
+          }
+        }
+      }
+    }
+  },
+  "contact_page": {
+    "contact_info": {
+      "phone_1_name": "Kowsik",
+      "phone_1": "+880 1799-334656",
+      "phone_1_raw": "+8801799334656",
+      "phone_2_name": "Dip",
+      "phone_2": "+880 1700-504456",
+      "phone_2_raw": "+8801700504456",
+      "email": "shokhersrity@gmail.com",
+      "location": "Bhanga, Faridpur, Bangladesh",
+      "map_src": "https://maps.google.com/maps?q=Shokher+Srity,+Bhanga,+Faridpur&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      "isActive": true
+    },
+    "business_hours": {
+      "weekdays": "9:00 AM - 8:00 PM",
+      "saturday": "10:00 AM - 6:00 PM",
+      "sunday": "By Appointment",
+      "wedding_days": "24/7 Coverage",
+      "isActive": true
+    },
+    "stats": {
+      "satisfaction": "100%",
+      "experience": "5+",
+      "weddings": "200+",
+      "isActive": true
+    }
+  }
+}

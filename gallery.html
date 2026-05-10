@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://www.googleapis.com https://unpkg.com https://*.firebaseio.com https://*.firebasedatabase.app; style-src 'self' https://fonts.googleapis.com https://unpkg.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com; img-src 'self' data: https: blob:; frame-src https://maps.google.com https://www.google.com; object-src 'none';">
+
+    <meta name="theme-color" content="#0a0805">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Primary SEO -->
+    <title>Wedding Photography Gallery | ShokherSrity Portfolio Bangladesh</title>
+    <meta name="description" content="Browse the ShokherSrity wedding photography portfolio — bridal portraits, holud, engagement, reception, baby shoots and more, captured across Bangladesh in Faridpur, Dhaka and beyond.">
+    <meta name="keywords" content="wedding photography portfolio Bangladesh, ShokherSrity gallery, Bangladeshi wedding photos, bridal photography portfolio, holud photography portfolio, engagement photoshoot gallery, reception photography Bangladesh, baby photoshoot gallery, wedding photographer portfolio Faridpur, wedding photographer portfolio Dhaka">
+    <meta name="author" content="ShokherSrity">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://shokhersrity.github.io/gallery.html">
+
+    <!-- Geo targeting -->
+    <meta name="geo.region" content="BD">
+    <meta name="geo.placename" content="Bhanga, Faridpur, Bangladesh">
+    <meta name="geo.position" content="23.4961;89.7631">
+    <meta name="ICBM" content="23.4961, 89.7631">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ShokherSrity">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://shokhersrity.github.io/gallery.html">
+    <meta property="og:title" content="Wedding Photography Gallery | ShokherSrity Bangladesh">
+    <meta property="og:description" content="Bridal, holud, engagement, reception &amp; baby shoots captured across Bangladesh.">
+    <meta property="og:image" content="https://shokhersrity.github.io/attached_assets/Wedding%20Photoshooot/1.webp">
+    <meta property="og:image:alt" content="ShokherSrity wedding photography portfolio">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wedding Photography Gallery | ShokherSrity Bangladesh">
+    <meta name="twitter:description" content="Bridal, holud, engagement, reception &amp; baby shoots captured across Bangladesh.">
+    <meta name="twitter:image" content="https://shokhersrity.github.io/attached_assets/Wedding%20Photoshooot/1.webp">
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="attached_assets/logo.webp" type="image/webp">
+    <link rel="apple-touch-icon" href="attached_assets/logo.webp">
+
+    <!-- Structured data: ImageGallery -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "url": "https://shokhersrity.github.io/gallery.html",
+      "name": "ShokherSrity Wedding Photography Gallery",
+      "description": "Wedding, bridal, holud, engagement, reception, and baby photography by ShokherSrity in Bangladesh.",
+      "isPartOf": {"@id": "https://shokhersrity.github.io/#website"},
+      "publisher": {"@id": "https://shokhersrity.github.io/#business"}
+    }
+    </script>
+</head>
+
+<body class="page-gallery">
+    <!-- Dark backdrop — sits at top of document flow so the transparent
+         navbar always has a dark surface on initial load. Scrolls away
+         with the page, so the nav stays transparent over content below. -->
+    <div class="nav-top-backdrop" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">ShokherSrity</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reels.html">Reels</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="gallery-page">
+        <!-- Gallery Header -->
+        <div class="gallery-header" data-aos="fade-down">
+            <span class="section-label" style="color: var(--color-gold);">Portfolio</span>
+            <h1>Our <span class="text-gradient">Gallery</span></h1>
+            <p>Explore our collection of wedding stories, each frame a testament to love, joy, and celebration</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="gallery-filters" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="wedding">Wedding</button>
+            <button class="filter-btn" data-filter="bride">Bride</button>
+            <button class="filter-btn" data-filter="reception">Reception</button>
+            <button class="filter-btn" data-filter="engagement">Engagement</button>
+            <button class="filter-btn" data-filter="babyshower">Baby Shower</button>
+            <button class="filter-btn" data-filter="baby">Baby Photoshoot</button>
+        </div>
+
+        <!-- Masonry Grid - Photos loaded dynamically from categorized folders -->
+        <div class="masonry-grid" data-aos="fade-up" id="gallery-grid">
+            <!-- Gallery items will be generated by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">ShokherSrity</a>
+                <p>Premium wedding photography services in Bangladesh. Capturing your love story with elegance,
+                    artistry, and passion.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="reels.html">Reels</a>
+                    <a href="packages.html">Packages</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Services</h4>
+                <div class="footer-links">
+                    <a href="packages.html">Wedding Photography</a>
+                    <a href="packages.html">Cinematography</a>
+                    <a href="packages.html">Portrait Sessions</a>
+                    <a href="packages.html">Event Coverage</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Contact</h4>
+                <div class="footer-links">
+                    <a href="mailto:shokhersrity@gmail.com">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        shokhersrity@gmail.com
+                    </a>
+                    <a href="tel:+8801799334656">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z">
+                            </path>
+                        </svg>
+                        +880 1799-334656
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copyright">
+                &copy; <span data-copyright-year>2024</span> ShokherSrity. All rights reserved.
+            </p>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/shokhersrity" target="_blank" aria-label="Facebook">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/shokhersrity" target="_blank" aria-label="Instagram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="https://wa.me/8801799334656" target="_blank" aria-label="WhatsApp">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                </a>
+                <a href="https://www.youtube.com/@shokhersrity" target="_blank" aria-label="YouTube">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z">
+                        </path>
+                        <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none">
+                        </polygon>
+                    </svg>
+                </a>
+                <a href="https://www.tiktok.com/@shokhersrity" target="_blank" aria-label="TikTok">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox">
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-img">
+            <div class="lightbox-caption"></div>
+        </div>
+        <div class="lightbox-close">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </div>
+        <div class="lightbox-nav">
+            <div class="lightbox-prev">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </div>
+            <div class="lightbox-next">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- Firebase SDK (compat v9) -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script src="firebase-gallery.js"></script>
+    <script src="whatsapp-widget.js"></script>
+    <script src="pwa.js"></script>
+</body>
+
+</html>

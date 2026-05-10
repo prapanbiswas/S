@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://www.googleapis.com https://unpkg.com https://*.firebaseio.com https://*.firebasedatabase.app; style-src 'self' https://fonts.googleapis.com https://unpkg.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com; img-src 'self' data: https: blob:; frame-src 'none'; object-src 'none';">
+
+    <meta name="theme-color" content="#0a0805">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Primary SEO -->
+    <title>Cinematic Wedding Reels &amp; Videos | ShokherSrity Bangladesh</title>
+    <meta name="description" content="Watch cinematic wedding reels &amp; films by ShokherSrity. Bridal, holud, engagement, reception &amp; pre-wedding videography from across Bangladesh — Faridpur, Dhaka and beyond.">
+    <meta name="keywords" content="wedding reels Bangladesh, cinematic wedding video Bangladesh, wedding videography Bangladesh, ShokherSrity reels, wedding films Bangladesh, holud video, engagement video, reception cinematic film, bridal reel, wedding cinematographer Bangladesh, wedding videographer Faridpur, wedding videographer Dhaka">
+    <meta name="author" content="ShokherSrity">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://shokhersrity.github.io/reels.html">
+
+    <!-- Geo targeting -->
+    <meta name="geo.region" content="BD">
+    <meta name="geo.placename" content="Bhanga, Faridpur, Bangladesh">
+    <meta name="geo.position" content="23.4961;89.7631">
+    <meta name="ICBM" content="23.4961, 89.7631">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="video.other">
+    <meta property="og:site_name" content="ShokherSrity">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://shokhersrity.github.io/reels.html">
+    <meta property="og:title" content="Cinematic Wedding Reels &amp; Videos | ShokherSrity Bangladesh">
+    <meta property="og:description" content="Bridal, holud, engagement &amp; reception cinematic films from across Bangladesh.">
+    <meta property="og:image" content="https://shokhersrity.github.io/attached_assets/Wedding%20Photoshooot/1.webp">
+    <meta property="og:image:alt" content="ShokherSrity wedding cinematic reels">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cinematic Wedding Reels &amp; Videos | ShokherSrity Bangladesh">
+    <meta name="twitter:description" content="Bridal, holud, engagement &amp; reception cinematic films from across Bangladesh.">
+    <meta name="twitter:image" content="https://shokhersrity.github.io/attached_assets/Wedding%20Photoshooot/1.webp">
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="attached_assets/logo.webp" type="image/webp">
+    <link rel="apple-touch-icon" href="attached_assets/logo.webp">
+
+    <!-- Structured data: CollectionPage of videos -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "url": "https://shokhersrity.github.io/reels.html",
+      "name": "ShokherSrity Wedding Reels",
+      "description": "Cinematic wedding reels and films by ShokherSrity, Bangladesh.",
+      "isPartOf": {"@id": "https://shokhersrity.github.io/#website"},
+      "publisher": {"@id": "https://shokhersrity.github.io/#business"},
+      "about": {
+        "@type": "Service",
+        "name": "Wedding Cinematography",
+        "provider": {"@id": "https://shokhersrity.github.io/#business"}
+      }
+    }
+    </script>
+</head>
+<body class="reels-body">
+    
+    <!-- Top Bar -->
+    <div class="reels-topbar">
+        <a href="index.html" class="reels-back" aria-label="Go back">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </a>
+        <div class="reels-topbar-title">
+            <span class="reels-topbar-label">Reels</span>
+        </div>
+        <a href="index.html" class="reels-logo-link">
+            <span class="reels-logo-text">ShokherSrity</span>
+        </a>
+    </div>
+
+    <!-- Reel Counter / Progress -->
+    <div class="reel-progress-bar" id="reel-progress">
+        <div class="reel-progress-dot active" data-index="0"></div>
+        <div class="reel-progress-dot" data-index="1"></div>
+        <div class="reel-progress-dot" data-index="2"></div>
+    </div>
+
+    <!-- Reels Feed Container -->
+    <div class="reels-feed" id="reels-feed">
+
+        <!-- Reel 1 -->
+        <div class="reel-item" data-index="0">
+            <video class="reel-video" src="attached_assets/video/06 Reels.mp4" loop playsinline preload="metadata" poster=""></video>
+            
+            <!-- Tap zones -->
+            <div class="reel-tap-zone reel-tap-left"></div>
+            <div class="reel-tap-zone reel-tap-right"></div>
+
+            <!-- Central play/pause feedback -->
+            <div class="reel-play-feedback" id="feedback-0">
+                <div class="reel-play-icon">
+                    <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                </div>
+                <div class="reel-pause-icon">
+                    <svg viewBox="0 0 24 24" fill="white"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                </div>
+            </div>
+
+            <!-- Video Progress Bar -->
+            <div class="reel-video-progress">
+                <div class="reel-video-progress-fill" id="progress-0"></div>
+            </div>
+
+            <!-- Info -->
+            <div class="reel-info">
+                <div class="reel-info-left">
+                    <div class="reel-author-row">
+                        <div class="reel-author-avatar">
+                            <img src="attached_assets/logo.webp" alt="ShokherSrity" width="36" height="36">
+                        </div>
+                        <span class="reel-author-name">ShokherSrity</span>
+                    </div>
+                    <h3 class="reel-title">Cinematic Wedding Reel</h3>
+                    <p class="reel-desc">An elegant dance of love captured in every frame ✨</p>
+                </div>
+                <div class="reel-info-right">
+                    <button class="reel-action-btn reel-mute-btn" data-index="0" aria-label="Toggle mute">
+                        <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                        <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reel 2 -->
+        <div class="reel-item" data-index="1">
+            <video class="reel-video" src="attached_assets/video/Reels.mp4" loop playsinline preload="metadata" poster=""></video>
+            
+            <div class="reel-tap-zone reel-tap-left"></div>
+            <div class="reel-tap-zone reel-tap-right"></div>
+
+            <div class="reel-play-feedback" id="feedback-1">
+                <div class="reel-play-icon">
+                    <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                </div>
+                <div class="reel-pause-icon">
+                    <svg viewBox="0 0 24 24" fill="white"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                </div>
+            </div>
+
+            <div class="reel-video-progress">
+                <div class="reel-video-progress-fill" id="progress-1"></div>
+            </div>
+
+            <div class="reel-info">
+                <div class="reel-info-left">
+                    <div class="reel-author-row">
+                        <div class="reel-author-avatar">
+                            <img src="attached_assets/logo.webp" alt="ShokherSrity" width="36" height="36">
+                        </div>
+                        <span class="reel-author-name">ShokherSrity</span>
+                    </div>
+                    <h3 class="reel-title">The Grand Reception</h3>
+                    <p class="reel-desc">Where elegance meets celebration 💫</p>
+                </div>
+                <div class="reel-info-right">
+                    <button class="reel-action-btn reel-mute-btn" data-index="1" aria-label="Toggle mute">
+                        <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                        <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reel 3 -->
+        <div class="reel-item" data-index="2">
+            <video class="reel-video" src="attached_assets/video/reels44.mp4" loop playsinline preload="metadata" poster=""></video>
+            
+            <div class="reel-tap-zone reel-tap-left"></div>
+            <div class="reel-tap-zone reel-tap-right"></div>
+
+            <div class="reel-play-feedback" id="feedback-2">
+                <div class="reel-play-icon">
+                    <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                </div>
+                <div class="reel-pause-icon">
+                    <svg viewBox="0 0 24 24" fill="white"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                </div>
+            </div>
+
+            <div class="reel-video-progress">
+                <div class="reel-video-progress-fill" id="progress-2"></div>
+            </div>
+
+            <div class="reel-info">
+                <div class="reel-info-left">
+                    <div class="reel-author-row">
+                        <div class="reel-author-avatar">
+                            <img src="attached_assets/logo.webp" alt="ShokherSrity" width="36" height="36">
+                        </div>
+                        <span class="reel-author-name">ShokherSrity</span>
+                    </div>
+                    <h3 class="reel-title">Beautiful Details</h3>
+                    <p class="reel-desc">Telling your love story frame by frame 🎬</p>
+                </div>
+                <div class="reel-info-right">
+                    <button class="reel-action-btn reel-mute-btn" data-index="2" aria-label="Toggle mute">
+                        <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                        <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK (compat v9) -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="reels.js"></script>
+    <script src="firebase-reels.js"></script>
+    <script src="whatsapp-widget.js"></script>
+    <script src="pwa.js"></script>
+</body>
+</html>
