@@ -87,140 +87,11 @@
         </a>
     </div>
 
-    <!-- Reel Counter / Progress -->
-    <div class="reel-progress-bar" id="reel-progress">
-        <div class="reel-progress-dot active" data-index="0"></div>
-        <div class="reel-progress-dot" data-index="1"></div>
-        <div class="reel-progress-dot" data-index="2"></div>
-    </div>
+    <!-- Reel Counter / Progress — rebuilt by firebase-reels.js -->
+    <div class="reel-progress-bar" id="reel-progress"></div>
 
-    <!-- Reels Feed Container -->
-    <div class="reels-feed" id="reels-feed">
-
-        <!-- Reel 1 -->
-        <div class="reel-item" data-index="0">
-            <video class="reel-video" src="attached_assets/video/06 Reels.mp4" loop playsinline preload="metadata" poster=""></video>
-            
-            <!-- Tap zones -->
-            <div class="reel-tap-zone reel-tap-left"></div>
-            <div class="reel-tap-zone reel-tap-right"></div>
-
-            <!-- Central play/pause feedback -->
-            <div class="reel-play-feedback" id="feedback-0">
-                <div class="reel-play-icon">
-                    <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                </div>
-                <div class="reel-pause-icon">
-                    <svg viewBox="0 0 24 24" fill="white"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-                </div>
-            </div>
-
-            <!-- Video Progress Bar -->
-            <div class="reel-video-progress">
-                <div class="reel-video-progress-fill" id="progress-0"></div>
-            </div>
-
-            <!-- Info -->
-            <div class="reel-info">
-                <div class="reel-info-left">
-                    <div class="reel-author-row">
-                        <div class="reel-author-avatar">
-                            <img src="attached_assets/logo.webp" alt="ShokherSrity" width="36" height="36">
-                        </div>
-                        <span class="reel-author-name">ShokherSrity</span>
-                    </div>
-                    <h3 class="reel-title">Cinematic Wedding Reel</h3>
-                    <p class="reel-desc">An elegant dance of love captured in every frame ✨</p>
-                </div>
-                <div class="reel-info-right">
-                    <button class="reel-action-btn reel-mute-btn" data-index="0" aria-label="Toggle mute">
-                        <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-                        <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Reel 2 -->
-        <div class="reel-item" data-index="1">
-            <video class="reel-video" src="attached_assets/video/Reels.mp4" loop playsinline preload="metadata" poster=""></video>
-            
-            <div class="reel-tap-zone reel-tap-left"></div>
-            <div class="reel-tap-zone reel-tap-right"></div>
-
-            <div class="reel-play-feedback" id="feedback-1">
-                <div class="reel-play-icon">
-                    <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                </div>
-                <div class="reel-pause-icon">
-                    <svg viewBox="0 0 24 24" fill="white"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-                </div>
-            </div>
-
-            <div class="reel-video-progress">
-                <div class="reel-video-progress-fill" id="progress-1"></div>
-            </div>
-
-            <div class="reel-info">
-                <div class="reel-info-left">
-                    <div class="reel-author-row">
-                        <div class="reel-author-avatar">
-                            <img src="attached_assets/logo.webp" alt="ShokherSrity" width="36" height="36">
-                        </div>
-                        <span class="reel-author-name">ShokherSrity</span>
-                    </div>
-                    <h3 class="reel-title">The Grand Reception</h3>
-                    <p class="reel-desc">Where elegance meets celebration 💫</p>
-                </div>
-                <div class="reel-info-right">
-                    <button class="reel-action-btn reel-mute-btn" data-index="1" aria-label="Toggle mute">
-                        <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-                        <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Reel 3 -->
-        <div class="reel-item" data-index="2">
-            <video class="reel-video" src="attached_assets/video/reels44.mp4" loop playsinline preload="metadata" poster=""></video>
-            
-            <div class="reel-tap-zone reel-tap-left"></div>
-            <div class="reel-tap-zone reel-tap-right"></div>
-
-            <div class="reel-play-feedback" id="feedback-2">
-                <div class="reel-play-icon">
-                    <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                </div>
-                <div class="reel-pause-icon">
-                    <svg viewBox="0 0 24 24" fill="white"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
-                </div>
-            </div>
-
-            <div class="reel-video-progress">
-                <div class="reel-video-progress-fill" id="progress-2"></div>
-            </div>
-
-            <div class="reel-info">
-                <div class="reel-info-left">
-                    <div class="reel-author-row">
-                        <div class="reel-author-avatar">
-                            <img src="attached_assets/logo.webp" alt="ShokherSrity" width="36" height="36">
-                        </div>
-                        <span class="reel-author-name">ShokherSrity</span>
-                    </div>
-                    <h3 class="reel-title">Beautiful Details</h3>
-                    <p class="reel-desc">Telling your love story frame by frame 🎬</p>
-                </div>
-                <div class="reel-info-right">
-                    <button class="reel-action-btn reel-mute-btn" data-index="2" aria-label="Toggle mute">
-                        <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-                        <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- Reels Feed Container — rebuilt by firebase-reels.js -->
+    <div class="reels-feed" id="reels-feed"></div>
 
     <!-- Firebase SDK (compat v9) -->
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
@@ -229,6 +100,7 @@
     <script src="firebase-config.js"></script>
     <script src="reels.js"></script>
     <script src="firebase-reels.js"></script>
+    <script src="firebase-footer.js"></script>
     <script src="whatsapp-widget.js"></script>
     <script src="pwa.js"></script>
 </body>

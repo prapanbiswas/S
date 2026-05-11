@@ -1,7 +1,7 @@
 /**
  * ShokherSrity — Firebase Contact Page Hydration
  * Fetches contact_page from Firebase and updates the contact cards,
- * business hours, map, and stats sections.
+ * business hours, map, stats, and WhatsApp inquiry buttons.
  * Loaded after firebase-config.js and script.js on contact.html.
  */
 
@@ -43,6 +43,18 @@
     const mapAddr = document.querySelector(".map-card-address");
     if (mapAddr && info.location) {
       mapAddr.innerHTML = `<span aria-hidden="true">📍</span> ${info.location}`;
+    }
+
+    if (info.phone_1_raw) {
+      const rawNum = info.phone_1_raw.replace("+", "");
+      document.querySelectorAll("[data-whatsapp]").forEach((el) => {
+        el.dataset.whatsapp = rawNum;
+      });
+      const waBtn = document.querySelector(".whatsapp-btn");
+      if (waBtn) {
+        const msg = encodeURIComponent("Hello! I would like to inquire about your wedding photography services.");
+        waBtn.href = `https://wa.me/${rawNum}?text=${msg}`;
+      }
     }
   }
 

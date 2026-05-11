@@ -1739,5 +1739,21 @@
       "weddings": "200+",
       "isActive": true
     }
+  },
+  "site_settings": {
+    "footer": {
+      "brand_text": "Premium wedding photography services in Bangladesh. Capturing your love story with elegance, artistry, and passion.",
+      "email": "shokhersrity@gmail.com",
+      "phone_display": "+880 1799-334656",
+      "phone_raw": "+8801799334656",
+      "social": {
+        "facebook": "https://www.facebook.com/shokhersrity",
+        "instagram": "https://www.instagram.com/shokhersrity",
+        "whatsapp": "https://wa.me/8801799334656",
+        "youtube": "https://www.youtube.com/@shokhersrity",
+        "tiktok": "https://www.tiktok.com/@shokhersrity"
+      },
+      "isActive": true
+    }
   }
 }

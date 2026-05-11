@@ -1,6 +1,7 @@
 /**
  * ShokherSrity — Firebase Packages Hydration
- * Fetches package_page/tiers from Firebase and rebuilds the package cards.
+ * Fetches package_page/tiers from Firebase and rebuilds the package cards
+ * AND the tier section headers.
  * Maintains the exact same HTML structure as the original static markup.
  * Loaded after firebase-config.js and script.js on packages.html.
  */
@@ -149,6 +150,21 @@
     });
   }
 
+  function updateTierHeader(tier) {
+    const containerId = tier.tier_id || "";
+    const headerId = "tier-header-" + containerId.replace("packages-", "");
+    const header = document.getElementById(headerId);
+    if (!header) return;
+    const labelEl = header.querySelector(".section-label");
+    const titleEl = header.querySelector(".section-title");
+    if (labelEl && tier.tier_label) labelEl.textContent = tier.tier_label;
+    if (titleEl && tier.tier_name) {
+      const parts = tier.tier_name.trim().split(" ");
+      const last  = parts.pop();
+      titleEl.innerHTML = `${parts.join(" ")} <span class="text-gradient">${last}</span>`;
+    }
+  }
+
   function hydratePackages() {
     if (!window.db) {
       console.warn("[firebase-packages] Firebase db not ready.");
@@ -165,6 +181,8 @@
           .sort((a, b) => (a.order || 0) - (b.order || 0));
 
         tiers.forEach((tier) => {
+          updateTierHeader(tier);
+
           const container = document.getElementById(tier.tier_id);
           if (!container) return;
 

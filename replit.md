@@ -30,8 +30,9 @@ Static HTML/CSS/JS website for ShokherSrity, a premium wedding photography servi
 - `firebase-gallery.js` — Fetches gallery_page; rebuilds masonry grid and homepage featured section
 - `firebase-homepage.js` — Fetches homepage; hydrates hero, about, stats, testimonials, CTA
 - `firebase-reels.js` — Fetches reel_page/videos; rebuilds reels feed DOM
-- `firebase-packages.js` — Fetches package_page/tiers; rebuilds package cards
-- `firebase-contact.js` — Fetches contact_page; updates phone, email, location, map, hours, stats
+- `firebase-packages.js` — Fetches package_page/tiers; rebuilds tier headers and package cards
+- `firebase-contact.js` — Fetches contact_page; updates phone, email, location, map, hours, stats, WhatsApp buttons
+- `firebase-footer.js` — Fetches site_settings/footer; hydrates brand text, email, phone, social links, copyright year on every public page
 - `admin.js` — Admin panel JS (auth guard, CRUD operations, isActive toggles)
 - `reels.js` — Extracted reels interaction script (static fallback while Firebase loads)
 - `packages-modal.js` — Extracted coming-soon modal script for packages page
@@ -42,7 +43,7 @@ Static HTML/CSS/JS website for ShokherSrity, a premium wedding photography servi
 2. **Enable Realtime Database** (Start in test mode, then apply the security rules)
 3. **Enable Authentication** → Email/Password provider
 4. **Replace placeholders** in `firebase-config.js` with your real config values
-5. **Import seed data**: In the Firebase console, import `firebase-db-seed.json` into your RTDB root
+5. **Import seed data**: In the Firebase console, import `firebase-db-seed.json` into your RTDB root (includes `site_settings/footer` for footer hydration)
 6. **Apply security rules**: Paste the contents of `firebase-security-rules.json` into your RTDB Rules tab, replacing `TARGET_ADMIN_UID` with your admin user's UID
 7. **Create admin user**: In Firebase Auth console, create an email/password user; copy their UID into the rules
 8. **Update `TARGET_ADMIN_UID`** in `admin.js` (the constant at the top) with the same UID

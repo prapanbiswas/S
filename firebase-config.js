@@ -12,14 +12,16 @@
  *    UID of your admin user from Firebase Authentication.
  */
 
-const FIREBASE_CONFIG = {
-  apiKey:            "YOUR_API_KEY",
-  authDomain:        "YOUR_PROJECT_ID.firebaseapp.com",
-  databaseURL:       "https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com",
-  projectId:         "YOUR_PROJECT_ID",
-  storageBucket:     "YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId:             "YOUR_APP_ID"
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCuFEa8Z-FACVQOu8pKN4b37W_cVZ-hZx0",
+  authDomain: "shokher-srity.firebaseapp.com",
+  databaseURL: "https://shokher-srity-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "shokher-srity",
+  storageBucket: "shokher-srity.firebasestorage.app",
+  messagingSenderId: "207020465987",
+  appId: "1:207020465987:web:80456d9cae781fa4e7d9f6",
+  measurementId: "G-D6MX56R4LN"
 };
 
 (function initFirebase() {
@@ -28,7 +30,7 @@ const FIREBASE_CONFIG = {
     return;
   }
   if (!firebase.apps.length) {
-    firebase.initializeApp(FIREBASE_CONFIG);
+    firebase.initializeApp(firebaseConfig);
   }
   window.db   = firebase.database();
   window.auth = firebase.auth();
